@@ -6,3 +6,6 @@ to run, minimum to run debian 13 with a bare minimum xorg install, and bare mini
 i suggest using ssh to control renderE, but if you want to, you can try getting the xterm window to work.
 ---
 you will need to run "nano ~/xinitrc" and change "virtual1" to whatever your display is shown as in xrandr.
+---
+user:dgadmin
+password:i1admin
