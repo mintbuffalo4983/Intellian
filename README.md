@@ -1,3 +1,4 @@
+<img width="1277" height="800" alt="Screenshot_20261128_053625" src="https://github.com/user-attachments/assets/149b9aea-0f01-4df8-ba14-84118afee00c" />
 # <img width="552" height="168" alt="intellian" src="https://github.com/user-attachments/assets/4ec20fe9-8c04-485d-aad3-414dbdc225d4" />
 intellistar 1 recreation in debian using renderE by LeWolfYT
 ---
