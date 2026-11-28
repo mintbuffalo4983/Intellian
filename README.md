@@ -1,11 +1,16 @@
 # <img width="552" height="168" alt="intellian" src="https://github.com/user-attachments/assets/4ec20fe9-8c04-485d-aad3-414dbdc225d4" />
 intellistar 1 recreation in debian using renderE by LeWolfYT
 ---
-to run, minimum to run debian 13 with a bare minimum xorg install, and bare minimum to run renderE
+basic setup in virtualbox:
+* extract VHD
+* load it into a MV
+* wait for login prompt
+* login (user: dgadmin password: i1admin)
+* chances are your going to need a different config from the on epreloaded, so i included a config genrator to generate a config.
+* cd renderE
+* startx
+* encodE
+* toggleNationalLDL 1 C
+* done! you now have intellian setup. there is probably more to come.
 ---
-i suggest using ssh to control renderE, but if you want to, you can try getting the xterm window to work.
----
-you will need to run "nano ~/xinitrc" and change "virtual1" to whatever your display is shown as in xrandr.
----
-user:dgadmin
-password:i1admin
+renderE by [LewolfYT](https://github.com/LeWolfYT/), twcstar config generator: [Kokoraii](https://github.com/kokoraii)
